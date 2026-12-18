@@ -1,32 +1,20 @@
-&#x20;\<div align="center">
-
 # ADEEBA NOUSHEEN
 
 ### AI & ML Student | Multidisciplinary Developer | Technology Enthusiast
 
 **Exploring ideas. Building solutions. Growing through technology.**
 
-\<a href="[https://adeebanousheen.github.io/Adeeba-Portfolio-2026/](https://adeebanousheen.github.io/Adeeba-Portfolio-2026/)">
-&#x20; \<img src="images/portfolio-project-images/portfolio-preview\.png.png" alt="Adeeba Nousheen Portfolio Preview" width="100%">
-\</a>
+![Portfolio Preview](images/portfolio-project-images/portfolio-preview.png.png)
 
-\<br>
+<p align="center">
 
-\<a href="[https://adeebanousheen.github.io/Adeeba-Portfolio-2026/](https://adeebanousheen.github.io/Adeeba-Portfolio-2026/)">
-&#x20; \<img src="[https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-654d39?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-654d39?style=for-the-badge\&logo=googlechrome\&logoColor=white)">
-\</a>
-\<a href="[https://github.com/AdeebaNousheen](https://github.com/AdeebaNousheen)">
-&#x20; \<img src="[https://img.shields.io/badge/GITHUB-171614?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-171614?style=for-the-badge\&logo=github\&logoColor=white)">
-\</a>
-\<a href="[https://www.linkedin.com/in/adeebanousheen/](https://www.linkedin.com/in/adeebanousheen/)">
-&#x20; \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)">
-\</a>
+[🌐 LIVE PORTFOLIO](https://adeebanousheen.github.io/Adeeba-Portfolio-2026/) · [💻 GITHUB](https://github.com/AdeebaNousheen) · [💼 LINKEDIN](https://www.linkedin.com/in/adeebanousheen/) · [📄 RESUME](resume.pdf)
 
+</p>
 
-\
-
-
-\</div>
+![Profile Views](https://komarev.com/ghpvc/?username=AdeebaNousheen&color=8b7355&style=flat)
+![GitHub Followers](https://img.shields.io/github/followers/AdeebaNousheen?style=flat&color=654d39)
+![GitHub Stars](https://img.shields.io/github/stars/AdeebaNousheen?style=flat&color=654d39)
 
 ---
 
@@ -34,18 +22,18 @@
 
 Hello! I'm **Adeeba Nousheen**, a final-year B.Tech student specializing in **Artificial Intelligence & Machine Learning (AI & ML)** at **Jayaprakash Narayan College of Engineering (JPNCE), Mahabubnagar, Telangana, India**, with expected graduation in 2027.
 
-I'm a multidisciplinary developer with a curiosity for exploring different areas of technology and building practical solutions.
+I'm a multidisciplinary developer interested in exploring different areas of technology and building practical solutions.
 
-My interests extend across Artificial Intelligence, Machine Learning, Software Development, Data Analytics, Android Development, Cybersecurity and Cloud Computing.
+My interests span Artificial Intelligence, Machine Learning, Software Development, Data Analytics, Android Development, Cybersecurity and Cloud Computing.
 
 I enjoy learning new technologies, experimenting with ideas, developing projects and turning concepts into functional applications.
 
-### A little about my journey
+### My Journey
 
 - 🎓 **Degree:** B.Tech — Artificial Intelligence & Machine Learning
 - 🏛️ **Institution:** Jayaprakash Narayan College of Engineering
 - 📍 **Location:** Mahabubnagar, Telangana, India
-- 📅 **Graduation:** Expected 2027
+- 📅 **Expected Graduation:** 2027
 - 💻 **Interests:** AI/ML, Software, Data, Android, Cybersecurity and Cloud
 - 🌱 **Mindset:** Independent learner. Always curious. Always growing.
 
@@ -55,11 +43,11 @@ I enjoy learning new technologies, experimenting with ideas, developing projects
 
 ### Programming Languages
 
-
-
-
-\
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Artificial Intelligence & Machine Learning
 
@@ -72,18 +60,19 @@ I enjoy learning new technologies, experimenting with ideas, developing projects
 
 ### Web & Software Development
 
-
-
-
-
-
-\
-
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 ### Data Analytics & Business Intelligence
 
-\
-
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 - Data cleaning and transformation
 - Data visualization
@@ -92,8 +81,8 @@ I enjoy learning new technologies, experimenting with ideas, developing projects
 
 ### Android Development
 
-\
-
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
 - Kotlin
 - Jetpack Compose
@@ -102,8 +91,8 @@ I enjoy learning new technologies, experimenting with ideas, developing projects
 
 ### Cybersecurity
 
-\
-
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=flat-square)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 
 - Network discovery
 - Open-port identification
@@ -113,25 +102,23 @@ I enjoy learning new technologies, experimenting with ideas, developing projects
 
 ### Cloud & Development Tools
 
-
-
-
-\
-
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## ✦ 03. FEATURED PROJECTS
 
-A selection of projects reflecting my exploration across AI, software engineering, mobile development, data analytics and cybersecurity.
+A collection of projects exploring different areas of technology, from intelligent applications to data-driven solutions.
 
-### 01 | TERRAFLUX
-
-\<div align="center">
-\<img src="images/portfolio-project-images/terraflux.jpg" alt="TERRAFLUX project preview" width="100%">
-\</div>
+### 01. TERRAFLUX
 
 **Weather Risk & Disaster Response**
+
+![TERRAFLUX Project](images/portfolio-project-images/terraflux.jpg)
 
 A technology-driven project developed for the Smart India Hackathon, exploring weather-risk awareness and disaster-response support.
 
@@ -141,19 +128,17 @@ A technology-driven project developed for the Smart India Hackathon, exploring w
 - Explores weather-risk information and awareness.
 - Focuses on technology-assisted disaster-response support.
 
-[🌐 Live Project](https://terraflux.netlify.app/) | [💻 GitHub Repository](https://github.com/AdeebaNousheen/TERRAFLUX)
+[🌐 Live Project](https://terraflux.netlify.app/) | [💻 Source Code](https://github.com/AdeebaNousheen/TERRAFLUX)
 
 ---
 
-### 02 | KISAN MITRA
-
-\<div align="center">
-\<img src="images/portfolio-project-images/kisan-mitra.jpg" alt="Kisan Mitra project preview" width="100%">
-\</div>
+### 02. KISAN MITRA
 
 **AI-Powered Farming Companion**
 
-An Android application designed to explore AI-assisted plant-disease support and accessible digital experiences for farmers.
+![Kisan Mitra Project](images/portfolio-project-images/kisan-mitra.jpg)
+
+An Android application exploring AI-assisted plant-disease support and accessible digital experiences for farmers.
 
 **Technologies:** Kotlin · Jetpack Compose · AI Integration · Android
 
@@ -161,17 +146,15 @@ An Android application designed to explore AI-assisted plant-disease support and
 - Explores AI-assisted plant-disease identification.
 - Combines Android development with an agricultural use case.
 
-[💻 GitHub Repository](https://github.com/AdeebaNousheen/kisan-mitra-plant-disease-app)
+[💻 Source Code](https://github.com/AdeebaNousheen/kisan-mitra-plant-disease-app)
 
 ---
 
-### 03 | SMARTSPEND
-
-\<div align="center">
-\<img src="images/portfolio-project-images/smartspend.jpg" alt="SmartSpend project preview" width="100%">
-\</div>
+### 03. SMARTSPEND
 
 **AI Personal Expense Tracker**
+
+![SmartSpend Project](images/portfolio-project-images/smartspend.jpg)
 
 A personal expense-tracking project exploring machine learning and NLP concepts to support smarter expense management.
 
@@ -181,17 +164,19 @@ A personal expense-tracking project exploring machine learning and NLP concepts 
 - SQLite-based data storage.
 - Exploration of intelligent expense-analysis concepts.
 
-[🌐 Live Project](https://super-paletas-20374b.netlify.app/) | [💻 GitHub Repository](https://github.com/AdeebaNousheen/SmartSpend-AI-Personal-Expense-Tracker)
+[🌐 Live Project](https://super-paletas-20374b.netlify.app/) | [💻 Source Code](https://github.com/AdeebaNousheen/SmartSpend-AI-Personal-Expense-Tracker)
 
 ---
 
-### 04 | CRAVE METRICS
-
-\<div align="center">
-\<img src="images/portfolio-project-images/crave-metrics-dashboard.webp" alt="Crave Metrics Power BI dashboard" width="100%">
-\</div>
+### 04. CRAVE METRICS
 
 **Food Sales Analytics Dashboard**
+
+![Crave Metrics Project](images/portfolio-project-images/crave-metrics.jpg)
+
+**Power BI Dashboard Preview**
+
+![Crave Metrics Dashboard](images/portfolio-project-images/crave-metrics-dashboard.webp)
 
 A data analytics project focused on exploring food-sales data and presenting business insights through Power BI visualizations.
 
@@ -203,17 +188,15 @@ A data analytics project focused on exploring food-sales data and presenting bus
 
 **Featured insight:** Fast Food accounts for 46.47% of total sales in the analyzed dataset.
 
-[💻 GitHub Repository](https://github.com/AdeebaNousheen/Crave-Metrics-)
+[💻 Source Code](https://github.com/AdeebaNousheen/Crave-Metrics-)
 
 ---
 
-### 05 | TAQWA
-
-\<div align="center">
-\<img src="images/portfolio-project-images/taqwa.jpg" alt="Taqwa project preview" width="100%">
-\</div>
+### 05. TAQWA
 
 **Mindful Islamic Productivity Platform**
+
+![Taqwa Project](images/portfolio-project-images/taqwa.jpg)
 
 A web platform bringing together Islamic resources and daily productivity features in one digital experience.
 
@@ -224,17 +207,15 @@ A web platform bringing together Islamic resources and daily productivity featur
 - Dhikr tracking.
 - Islamic guidance and spiritual productivity features.
 
-[🌐 Live Project](https://taqwa-six.vercel.app/dashboard) | [💻 GitHub Repository](https://github.com/AdeebaNousheen/taqwa)
+[🌐 Live Project](https://taqwa-six.vercel.app/dashboard) | [💻 Source Code](https://github.com/AdeebaNousheen/taqwa)
 
 ---
 
-### 06 | VULNERABILITY ASSESSMENT
-
-\<div align="center">
-\<img src="images/portfolio-project-images/cybersecurity.jpg" alt="Cybersecurity vulnerability assessment project preview" width="100%">
-\</div>
+### 06. VULNERABILITY ASSESSMENT
 
 **Vulnerability Assessment Using Nmap & OpenVAS**
+
+![Cybersecurity Project](images/portfolio-project-images/cybersecurity.jpg)
 
 A controlled lab-based cybersecurity project exploring network discovery, service enumeration and vulnerability scanning.
 
@@ -245,7 +226,7 @@ A controlled lab-based cybersecurity project exploring network discovery, servic
 - Vulnerability scanning in a controlled environment.
 - Practical exploration of network security tools.
 
-[💻 GitHub Repository](https://github.com/AdeebaNousheen/Cybersecurity-Task4-Vulnerability-Assessment-Using-Nmap-and-OpenVAS)
+[💻 Source Code](https://github.com/AdeebaNousheen/Cybersecurity-Task4-Vulnerability-Assessment-Using-Nmap-and-OpenVAS)
 
 ---
 
@@ -258,8 +239,7 @@ I continuously strengthen my technical knowledge through structured learning, ce
 - CCNA: Introduction to Networks
 - CCNA: Switching, Routing and Wireless Essentials
 - CCNA: Enterprise Networking, Security and Automation
-- Python Essentials 1
-- Python Essentials 2
+- Python Essentials 1 & 2
 - Introduction to Data Science
 - Introduction to Modern AI
 - Apply AI: Analyze Customer Reviews
@@ -299,14 +279,14 @@ I continuously strengthen my technical knowledge through structured learning, ce
 
 My journey is driven by curiosity, experimentation and consistent learning.
 
-| Area                 | Learning Focus                              |
-| -------------------- | ------------------------------------------- |
-| AI & ML              | Machine Learning, NLP, Generative AI        |
+| Area | Learning Focus |
+|---|---|
+| AI & ML | Machine Learning, NLP, Generative AI |
 | Software Development | Web applications, APIs, full-stack concepts |
-| Data Analytics       | SQL, Excel, Power BI, visualization         |
-| Android Development  | Kotlin, Jetpack Compose                     |
-| Cybersecurity        | Network discovery, vulnerability assessment |
-| Cloud Computing      | AWS, Google Cloud, hands-on labs            |
+| Data Analytics | SQL, Excel, Power BI, visualization |
+| Android Development | Kotlin, Jetpack Compose |
+| Cybersecurity | Network discovery, vulnerability assessment |
+| Cloud Computing | AWS, Google Cloud, hands-on labs |
 
 ### Current Focus
 
@@ -320,9 +300,7 @@ My journey is driven by curiosity, experimentation and consistent learning.
 
 ## ✦ 06. MY PORTFOLIO WEBSITE
 
-\<div align="center">
-
-\<img src="images/portfolio-project-images/portfolio-preview\.png.png" alt="Adeeba Nousheen personal portfolio website" width="100%">
+![Portfolio Website Preview](images/portfolio-project-images/portfolio-preview.png.png)
 
 ### A Personal Archive of My Work & Growth
 
@@ -332,23 +310,17 @@ An editorial scrapbook-inspired portfolio showcasing my projects, technical skil
 
 **Built with:** HTML · CSS · JavaScript
 
+[🌐 EXPLORE MY LIVE PORTFOLIO](https://adeebanousheen.github.io/Adeeba-Portfolio-2026/)
 
-
-[Open Portfolio Website](https://adeebanousheen.github.io/Adeeba-Portfolio-2026/)
-
-\</div>
+[📄 VIEW MY RESUME](resume.pdf)
 
 ---
 
 ## ✦ 07. GITHUB ACTIVITY
 
-\<div align="center">
+![Adeeba's GitHub Statistics](https://github-readme-stats.vercel.app/api?username=AdeebaNousheen&show_icons=true&hide_border=true&theme=transparent&title_color=8b7355&icon_color=8b7355)
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=AdeebaNousheen&show_icons=true&hide_border=true&theme=transparent&title_color=8b7355&icon_color=8b7355](https://github-readme-stats.vercel.app/api?username=AdeebaNousheen\&show_icons=true\&hide_border=true\&theme=transparent\&title_color=8b7355\&icon_color=8b7355)" alt="Adeeba's GitHub statistics">
-
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AdeebaNousheen&layout=compact&hide_border=true&theme=transparent&title_color=8b7355](https://github-readme-stats.vercel.app/api/top-langs/?username=AdeebaNousheen\&layout=compact\&hide_border=true\&theme=transparent\&title_color=8b7355)" alt="Most used programming languages">
-
-\</div>
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AdeebaNousheen&layout=compact&hide_border=true&theme=transparent&title_color=8b7355)
 
 ---
 
@@ -356,15 +328,16 @@ An editorial scrapbook-inspired portfolio showcasing my projects, technical skil
 
 I'm always open to learning opportunities, meaningful collaborations, technical discussions and exploring ideas that create practical impact.
 
-\<div align="center">
-
-\<a href="[https://adeebanousheen.github.io/Adeeba-Portfolio-2026/](https://adeebanousheen.github.io/Adeeba-Portfolio-2026/)"> \<img src="[https://img.shields.io/badge/Portfolio-654d39?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-654d39?style=for-the-badge\&logo=googlechrome\&logoColor=white)"> \</a> \<a href="[https://github.com/AdeebaNousheen](https://github.com/AdeebaNousheen)"> \<img src="[https://img.shields.io/badge/GitHub-171614?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-171614?style=for-the-badge\&logo=github\&logoColor=white)"> \</a> \<a href="[https://www.linkedin.com/in/adeebanousheen/](https://www.linkedin.com/in/adeebanousheen/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"> \</a> \<a href="[https://www.credly.com/users/adeeba-nousheen](https://www.credly.com/users/adeeba-nousheen)"> \<img src="[https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge\&logo=credly\&logoColor=white)"> \</a> \<a href="mailto\:airak7322\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-8b7355?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-8b7355?style=for-the-badge\&logo=gmail\&logoColor=white)"> \</a>
-
-\</div>
+| Platform | Link |
+|---|---|
+| 🌐 Portfolio | [Visit Website](https://adeebanousheen.github.io/Adeeba-Portfolio-2026/) |
+| 💻 GitHub | [AdeebaNousheen](https://github.com/AdeebaNousheen) |
+| 💼 LinkedIn | [Connect with me](https://www.linkedin.com/in/adeebanousheen/) |
+| 🏅 Credly | [View verified badges](https://www.credly.com/users/adeeba-nousheen) |
+| 📧 Email | [airak7322@gmail.com](mailto:airak7322@gmail.com) |
+| 📄 Resume | [View Resume](resume.pdf) |
 
 ---
-
-\<div align="center">
 
 ### "Independent learner. Always curious. Always growing."
 
@@ -373,5 +346,3 @@ I'm always open to learning opportunities, meaningful collaborations, technical 
 *Learning by building. Growing through every project.*
 
 © 2026 Adeeba Nousheen
-
-\</div>

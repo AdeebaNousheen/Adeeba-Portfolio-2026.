@@ -4747,6 +4747,335 @@ body.modal-open {
 }
 
 
+/* ==========================================
+   DARK LUXURY EDITORIAL — COLOUR UPDATE
+   ADEEBA NOUSHEEN PORTFOLIO 2026–2027
+========================================== */
+
+/* 1. New global colour system */
+
+:root {
+  --dark: #201D1B;
+  --dark-soft: #2B2526;
+
+  --cream: #F4EDDF;
+  --paper: #EDE3D2;
+  --paper-light: #F8F1E6;
+
+  --kraft: #B9A58A;
+  --brown: #542D3B;
+  --ink: #302629;
+
+  --muted: #817568;
+  --line: #C8B9A5;
+  --accent: #344137;
+
+  --luxury-wine: #542D3B;
+  --luxury-wine-light: #754353;
+  --luxury-forest: #344137;
+  --luxury-gold: #B49A72;
+}
+
+/* 2. Richer dark page background */
+
+body {
+  background:
+    radial-gradient(
+      ellipse at 12% 12%,
+      rgba(84, 45, 59, 0.20),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 88% 80%,
+      rgba(52, 65, 55, 0.18),
+      transparent 40%
+    ),
+    var(--dark);
+
+  color: var(--cream);
+}
+
+/* 3. Premium navigation */
+
+.topbar {
+  background: rgba(32, 29, 27, 0.96);
+  border-bottom: 1px solid rgba(180, 154, 114, 0.28);
+}
+
+.topbar nav a:hover,
+.topbar nav a.active {
+  color: var(--luxury-gold);
+}
+
+.edition {
+  color: var(--luxury-gold);
+}
+
+/* 4. Dark burgundy hero folder */
+
+#home .cover-folder {
+  background: linear-gradient(
+    135deg,
+    #542D3B,
+    #3D222D
+  );
+
+  border: 1px solid rgba(180, 154, 114, 0.45);
+  box-shadow:
+    0 28px 75px rgba(0, 0, 0, 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 0.10);
+}
+
+#home .folder-tab {
+  background: #754353;
+  color: #F8F1E6;
+  border: 1px solid rgba(180, 154, 114, 0.35);
+}
+
+/* 5. Refined hero paper */
+
+#home .cover-paper {
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(255,255,255,0.55),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      #F8F1E6,
+      #EDE3D2
+    );
+}
+
+#home .cover-title h1 {
+  color: #302629;
+}
+
+#home .cover-year {
+  color: var(--luxury-wine);
+}
+
+#home .cover-description {
+  color: #65564D;
+}
+
+#home .cover-side-note {
+  color: #EDE3D2;
+}
+
+/* 6. Forest-green binder */
+
+.about-binder {
+  background: linear-gradient(
+    135deg,
+    #344137,
+    #26332B
+  );
+
+  border: 1px solid rgba(180, 154, 114, 0.35);
+}
+
+/* 7. Stronger section labels */
+
+.section-heading > span,
+.projects-heading > span {
+  color: var(--luxury-gold);
+}
+
+.section-heading h2,
+.projects-heading h2 {
+  color: var(--cream);
+}
+
+/* 8. Project archive accents */
+
+.project-sheet {
+  border-top: 3px solid var(--luxury-wine);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.30);
+}
+
+.project-kicker {
+  color: var(--luxury-wine);
+}
+
+.project-copy h3 {
+  color: #302629;
+}
+
+.project-tags span {
+  border-color: #B49A72;
+  color: #542D3B;
+}
+
+/* 9. Certification accents */
+
+.certificate-paper {
+  border-left-color: var(--luxury-wine);
+}
+
+.cert-number {
+  color: var(--luxury-wine);
+}
+
+/* 10. Premium contact paper */
+
+.contact-paper {
+  border-top: 4px solid var(--luxury-wine);
+  box-shadow: 0 25px 55px rgba(0,0,0,0.32);
+}
+
+.contact-script {
+  color: var(--luxury-wine);
+}
+
+.contact-email {
+  border-color: var(--luxury-wine);
+  color: var(--luxury-wine);
+}
+
+.contact-email:hover {
+  background: #E1D2C0;
+}
+
+/* 11. Elegant archive buttons */
+
+.project-details-trigger {
+  background: var(--luxury-wine) !important;
+  color: #FFF8ED !important;
+  border-color: var(--luxury-wine) !important;
+}
+
+.project-details-trigger:hover {
+  background: var(--luxury-forest) !important;
+  border-color: var(--luxury-forest) !important;
+  color: #FFF8ED !important;
+}
+
+/* 12. Refined selection colour */
+
+::selection {
+  background: var(--luxury-wine);
+  color: #FFF8ED;
+}
+
+/* =========================================
+   DARK LUXURY EDITORIAL — HERO COLOUR UPDATE
+========================================= */
+
+:root {
+  --luxury-charcoal: #201D1B;
+  --luxury-burgundy: #542D3B;
+  --luxury-forest: #344137;
+  --luxury-ivory: #EDE3D2;
+  --luxury-muted: #B9AA98;
+}
+
+/* Main dark background */
+body {
+  background-color: var(--luxury-charcoal);
+}
+
+/* Navigation */
+.topbar {
+  background: rgba(32, 29, 27, 0.97);
+  border-bottom: 1px solid rgba(237, 227, 210, 0.15);
+}
+
+/* Hero surroundings */
+#home {
+  background-color: var(--luxury-charcoal);
+}
+
+/* Rich burgundy folder */
+#home .cover-folder {
+  background: linear-gradient(
+    135deg,
+    #653B4B,
+    #542D3B 55%,
+    #39232D
+  );
+  border: 1px solid rgba(237, 227, 210, 0.24);
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* Folder tab */
+#home .folder-tab {
+  background: #542D3B;
+  color: #F5E9E1;
+  border: 1px solid rgba(237, 227, 210, 0.2);
+}
+
+/* Warm ivory paper */
+#home .cover-paper {
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(70, 50, 35, 0.025) 0px,
+      rgba(70, 50, 35, 0.025) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    linear-gradient(
+      135deg,
+      #F5EDE0,
+      #EDE3D2
+    );
+}
+
+/* Portfolio title */
+#home .cover-title h1 {
+  color: #241D1C;
+}
+
+/* Script heading */
+#home .cover-title .small-script {
+  color: #795365;
+}
+
+/* Year and description */
+#home .cover-year {
+  color: #542D3B;
+}
+
+#home .cover-description {
+  color: #514438;
+}
+
+/* Primary action */
+#home .cover-actions a:first-child {
+  background: #542D3B;
+  border-color: #542D3B;
+  color: #FFF5EB;
+}
+
+/* Resume action */
+#home .cover-actions .resume-download {
+  background: #344137;
+  border-color: #344137;
+  color: #F5EDE0;
+}
+
+/* Button hover */
+#home .cover-actions a:hover {
+  background: #201D1B;
+  border-color: #201D1B;
+  color: #FFFFFF;
+}
+
+/* Folder caption */
+#home .cover-caption {
+  color: #695847;
+}
+
+/* Side note */
+#home .cover-side-note {
+  color: #EDE3D2;
+}
+
+
 
 
 

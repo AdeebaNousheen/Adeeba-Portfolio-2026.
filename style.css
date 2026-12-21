@@ -5076,6 +5076,162 @@ body {
 }
 
 
+/* =========================================
+   PHASE 2 — ABOUT SECTION
+   DARK LUXURY EDITORIAL
+========================================= */
+
+/* About binder */
+.about-binder {
+  position: relative;
+  background: linear-gradient(
+    145deg,
+    #292321,
+    #201D1B 65%,
+    #30232A
+  );
+  border: 1px solid rgba(237, 227, 210, 0.18);
+  border-radius: 5px;
+  box-shadow:
+    0 25px 65px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  transition: box-shadow 0.4s ease;
+}
+
+.about-binder:hover {
+  box-shadow:
+    0 30px 75px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* About heading */
+.about-binder h2 {
+  color: #EDE3D2;
+  font-family: var(--serif);
+  font-size: clamp(42px, 6vw, 64px);
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+.about-binder h2 em {
+  color: #B77C91;
+  font-style: italic;
+}
+
+/* Handwritten note */
+.about-binder .handwritten-note {
+  color: #C99EAA;
+  font-family: var(--script);
+  font-size: clamp(20px, 2.5vw, 27px);
+  margin-block: 15px 25px;
+}
+
+/* About paragraphs */
+.about-binder .about-description {
+  color: #D0C3B4;
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.95;
+  margin-bottom: 18px;
+}
+
+/* Highlight important words */
+.about-binder .about-description strong {
+  color: #F0DFD1;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(183, 124, 145, 0.65);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+/* Decorative binder rings */
+.about-binder .binder-rings span {
+  background: linear-gradient(
+    135deg,
+    #D0B58C,
+    #80664B
+  );
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Subtle reveal */
+.about-binder {
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.about-binder:hover {
+  border-color: rgba(183, 124, 145, 0.4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-binder {
+    transition: none;
+  }
+}
+
+/* =========================================
+   PHASE 2 — ABOUT SECTION
+   DARK LUXURY EDITORIAL REFINEMENT
+   Preserve original paper/book layout
+========================================= */
+
+/* Refined About heading */
+.about-binder h2 {
+  color: #29211F;
+  font-family: var(--serif);
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+.about-binder h2 em {
+  color: #542D3B;
+  font-style: italic;
+}
+
+/* Handwritten note */
+.about-binder .handwritten-note {
+  color: #754456;
+  font-family: var(--script);
+}
+
+/* About description */
+.about-binder .about-description {
+  color: #403832;
+  line-height: 1.9;
+}
+
+/* Important text */
+.about-binder .about-description strong {
+  color: #542D3B;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(84, 45, 59, 0.4);
+  text-underline-offset: 4px;
+}
+
+/* Binder ring refinement */
+.about-binder .binder-rings span {
+  background: linear-gradient(
+    135deg,
+    #B9AA98,
+    #654D57,
+    #D5C3A9
+  );
+  box-shadow: 0 2px 7px rgba(32, 29, 27, 0.2);
+}
+
+/* Subtle luxury border and shadow */
+.about-binder {
+  border-color: rgba(84, 45, 59, 0.2);
+  box-shadow: 0 18px 40px rgba(32, 29, 27, 0.12);
+}
+
+
+
 
 
 
